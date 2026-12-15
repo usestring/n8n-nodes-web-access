@@ -65,6 +65,18 @@ test('Page → Fetch posts the URL and options and shapes the Markdown reply', a
 	assert.deepEqual(items, [{ json: { statusCode: 200, markdown: '# A' }, pairedItem: { item: 0 } }]);
 });
 
+test('requests name this package and its version in the User-Agent, which the API counts usage by', async () => {
+	const { version } = require('../package.json');
+	const { ctx, requests } = context(
+		{ resource: 'page', operation: 'fetch', url: 'https://example.com/a', format: 'markdown', options: {} },
+		() => ({ body: '# A', headers: { 'x-status-code': '200' }, statusCode: 200 }),
+	);
+
+	await run(ctx);
+
+	assert.equal(requests[0].headers['User-Agent'], `n8n-nodes-web-access/${version}`);
+});
+
 test('Page → Fetch refuses rendering JavaScript together with custom headers', async () => {
 	const { ctx, requests } = context(
 		{
