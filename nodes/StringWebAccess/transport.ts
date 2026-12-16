@@ -1,7 +1,11 @@
 import type { IDataObject, IExecuteFunctions, IHttpRequestMethods, JsonObject } from 'n8n-workflow';
 import { NodeApiError, NodeOperationError, sleep } from 'n8n-workflow';
+import { version } from '../../package.json';
 
 export const BASE_URL = 'https://request.usestring.ai/v1';
+
+// String's API counts requests by the product name at the start of the User-Agent.
+const USER_AGENT = `n8n-nodes-web-access/${version}`;
 
 export const CREDENTIAL_NAME = 'stringWebAccessApi';
 
@@ -100,7 +104,7 @@ export async function stringApiRequest(
 				body,
 				qs,
 				json: expectJson,
-				headers: { 'Content-Type': 'application/json' },
+				headers: { 'Content-Type': 'application/json', 'User-Agent': USER_AGENT },
 				returnFullResponse: true,
 			},
 		)) as FullResponse;

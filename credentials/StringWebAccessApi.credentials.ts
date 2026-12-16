@@ -27,7 +27,7 @@ export class StringWebAccessApi implements ICredentialType {
 			required: true,
 			default: '',
 			description:
-				'Web Access API key. Create one under Settings in the String portal at https://portal.usestring.ai/settings.',
+				'Web Access API key. Create one under Settings in the String portal at https://portal.usestring.ai/settings?utm_source=n8n.',
 		},
 	];
 

@@ -27,9 +27,9 @@ npm install @usestring/n8n-nodes-web-access
 ## Credentials
 
 The node authenticates with a String Web Access API key, which needs a String account. If you do
-not have one, sign up at [usestring.ai](https://usestring.ai) first.
+not have one, sign up at [portal.usestring.ai](https://portal.usestring.ai/sign-up?utm_source=n8n) first.
 
-1. Sign in at [portal.usestring.ai](https://portal.usestring.ai/settings) and open **Settings**.
+1. Sign in at [portal.usestring.ai](https://portal.usestring.ai/settings?utm_source=n8n) and open **Settings**.
 2. Create a Web Access API key, or copy an existing one.
 3. In n8n, add a **String Web Access API** credential and paste the key into **API Key**.
 
