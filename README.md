@@ -92,8 +92,9 @@ AI Agent node directly and the model chooses the operation.
 
 ## Resources
 
-- [String Web Access documentation](https://portal.usestring.ai/docs)
-- [Web Access API reference](https://portal.usestring.ai/docs/api-reference/overview)
+- [String Web Access documentation](https://docs.usestring.ai/)
+- [Web Access API reference](https://docs.usestring.ai/api-reference/overview)
+- [Pricing](https://docs.usestring.ai/get-started/pricing)
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
 
 ### Using String Web Access without this node
